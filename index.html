@@ -377,8 +377,8 @@
         </div>
         <aside class="meta-card" aria-label="Politika bilgileri">
           <div class="meta-row"><span>Uygulama</span><strong>Diyet Cebimde</strong></div>
-          <div class="meta-row"><span>Sürüm</span><strong>2026.11.11.a</strong></div>
-          <div class="meta-row"><span>Son Güncelleme</span><strong>11 Kasım 2026</strong></div>
+          <div class="meta-row"><span>Sürüm</span><strong>2026.11.14.a</strong></div>
+          <div class="meta-row"><span>Son Güncelleme</span><strong>14 Kasım 2026</strong></div>
           <div class="meta-row"><span>İletişim</span><strong><a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a></strong></div>
           <p><small>İletişim bilgileri güncellendi: 9 Ekim 2026</small></p>
         </aside>
@@ -423,7 +423,7 @@
           <li><strong>Sağlık ve beslenme ile ilgili veriler:</strong> kilo, boy, yaş, cinsiyet, hedef kilo, vücut ölçüleri ve tahmini yağ oranı, alerji, kalori ve makro takibi, su tüketimi, aktivite/egzersiz verileri. Hastalık, tanı veya ilaç bilgisi toplanmaz.</li>
           <li><strong>İçerik verileri:</strong> sohbet içeriğinden türetilen özetler, konu/profil bilgileri, mesaj sayacı, manuel öğün kayıtları, yemek fotoğrafı analiz sonuçları.</li>
           <li><strong>Teknik veriler:</strong> uygulama sürümü, cihaz ve bağlantı bilgileri, işlem kayıtları, hata ayıklama ve güvenlik amaçlı teknik loglar.</li>
-          <li><strong>Reklam ve rıza verileri:</strong> reklam tanımlayıcıları, reklam etkileşimleri, izin/rıza durumu, platform reklam tercihleri ve ilgili ölçümleme olayları.</li>
+          <li><strong>Reklam ve tercih verileri (reklamlı sürümlerde):</strong> cihaz/reklam tanımlayıcıları, IP adresi, cihaz modeli, işletim sistemi ve uygulama sürümü; reklam gösterimi, tıklama, yükleme, performans ve ödül tamamlama olayları; bilgilendirme kaydı, kişiselleştirme tercihi ve sistem izin durumu. Ödül doğrulamasında uygulama kullanıcı kimliği, ödül miktarı ve tekil işlem kimliği de kullanılır. Sürüm kapsamı ve tercihler 7. bölümde açıklanmıştır.</li>
           <li><strong>İç analiz verileri:</strong> uygulama performansı, kullanım istatistikleri ve hizmet kalitesini izlemek için oluşturulan dahili metrikler.</li>
         </ul>
       </section>
@@ -480,12 +480,20 @@
       </section>
 
       <section class="section" id="tr-7">
-        <h2>7. Reklam, Rıza ve Takip (yalnızca Android)</h2>
-        <p>Bu bölüm yalnızca Android (Google Play) sürümü için geçerlidir. iOS (iPhone) sürümünde reklam ve reklam SDK'sı bulunmaz; reklam tanımlayıcısı toplanmaz ve takip yapılmaz.</p>
-        <p>Android sürümünde güncel reklam altyapımız Unity LevelPlay (ironSource) ve ironSource Ads kullanır. Banner, tam ekran ve isteğe bağlı ödüllü reklamlar gösterilebilir. Reklam sunumu ve ölçümleme sırasında cihaz/reklam tanımlayıcıları, IP adresi, teknik cihaz bilgileri, rıza sinyalleri ve reklam etkileşim olayları işlenebilir.</p>
-        <p>Ödüllü reklamın doğru hesaba eklenmesi için uygulama kullanıcı kimliği, ödül miktarı ve tekil işlem kimliği reklam sağlayıcısı ile sunucumuz arasında kullanılır. Sağlık ve beslenme içeriklerinizi reklam hedeflemesi için reklam sağlayıcısına göndermeyiz.</p>
-        <p>Uygulama içi yasal onay durumu reklam SDK'sına iletilir. Reklam kişiselleştirmesi sağlayıcının desteklediği rıza sinyallerine ve cihaz ayarlarına bağlıdır. Reklam tanımlayıcısı ve kişiselleştirme tercihlerinizi cihazınızın gizlilik/reklam ayarlarından yönetebilirsiniz. Güncel metinler uygulamada Ayarlar → Yasal Belgeler bölümündedir; rızanızı geri çekme ve veri hakları talepleriniz için <a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a> adresine yazabilirsiniz.</p>
-        <p>Sağlayıcının veri işleme ve gizlilik tercihleri için <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity uygulama kullanıcıları gizlilik politikasını</a> inceleyebilirsiniz.</p>
+        <h2>7. Reklam, Rıza ve Takip</h2>
+        <p><strong>Sürüm kapsamı:</strong> Android (Google Play) sürümünde reklamlar bulunur. iOS (iPhone) 1.3.0 (derleme 10) reklam SDK'sı içermez ve reklam göstermez. iOS için aşağıda açıklanan reklam özellikleri 1.4.0 ve sonraki reklamlı sürümler için hazırlanmıştır; bu metnin yayımlanması, cihazınızdaki 1.3.0 sürümünde reklamları açmaz. Bu özellikler yalnızca ilgili reklamlı güncellemeyi yüklediğinizde geçerli olur.</p>
+        <p>Reklamlı sürümler Unity LevelPlay (ironSource) ve ironSource Ads aracılığıyla banner, tam ekran ve isteğe bağlı ödüllü reklamlar gösterebilir. Reklam sunumu, sıklık yönetimi, performans ölçümü, güvenlik ve ödül doğrulama kapsamında şu veriler işlenebilir:</p>
+        <ul>
+          <li>Cihaz ve reklam tanımlayıcıları, IP adresi, cihaz modeli, işletim sistemi ve uygulama sürümü gibi teknik bilgiler.</li>
+          <li>Reklam gösterimi, tıklama ve ödül tamamlama olayları ile reklam yükleme ve performans bilgileri.</li>
+          <li>Ayrı reklam kişiselleştirme tercihiniz ve cihazın reklam/takip izin durumu.</li>
+          <li>Ödülün doğru hesaba eklenmesi için uygulama kullanıcı kimliği, ödül miktarı ve tekil işlem kimliği.</li>
+        </ul>
+        <p><strong>iOS'ta ilk kullanım öncesi bilgilendirme:</strong> Daha önce reklamsız sürümü kullanmış olsanız da reklam SDK'sı ilk kez başlatılmadan önce yeni reklam veri işlemesi açıklanır. Bilgilendirmeyi ertelediğiniz sürece reklam SDK'sı başlatılmaz; temel uygulama özellikleri kullanılmaya devam eder. Bilgilendirmeyi okuduğunuzu belirtmek kişiselleştirilmiş reklamlara veya Apple takip iznine onay vermez. Bu bilgilendirme kaydı (sürüm, dil ve tarih) ile reklam tercihiniz hesabınıza göre bu cihazda saklanır.</p>
+        <p><strong>Ayrı kişiselleştirme tercihi:</strong> iOS 1.4.0 ve güncellenen reklam tercihi akışını içeren Android sürümlerinde reklam kişiselleştirmesi varsayılan olarak kapalıdır. Ayarlar → Reklam tercihleri → Kişiselleştirilmiş reklamlar bölümünden ayrı olarak izin verebilir veya tercihinizi geri çekebilirsiniz. Genel yasal belgeleri veya sağlık verilerinin işlenmesini kabul etmek reklam kişiselleştirmesine izin vermez. Reklam SDK'sına genel yasal kabulünüz yerine bu ayrı tercihten türetilen rıza sinyali iletilir. Eski Android sürümünüzde bu seçenek görünmüyorsa uygulamayı güncelleyebilir ve cihazınızın gizlilik/reklam ayarlarını kullanabilirsiniz.</p>
+        <p><strong>iPhone takip izni:</strong> Kişiselleştirmeyi açmayı seçerseniz, işletim sisteminin desteklediği durumda Apple'ın Uygulama Takip Şeffaflığı (ATT) izni ayrıca istenir. Kişiselleştirme için hem uygulama içi tercihinizin açık olması hem de iPhone'un takip izni vermesi gerekir. Bu tercih veya sistem izni reddedildiğinde uygulamanın temel özellikleri kullanılmaya devam eder. Kişiselleştirilmemiş reklamlar gösterilebilir; bunların sunulması, ölçülmesi, güvenliği ve ödül doğrulaması için teknik ve reklam etkileşim verileri yine işlenebilir. Kişiselleştirmeyi kapatmak tüm reklam verisi işlemenin durduğu anlamına gelmez.</p>
+        <p>Daha önce iPhone'da takip izni verdiyseniz, uygulama içindeki kişiselleştirme tercihini kapatınca yeni reklam yükleme ve gösterimleri durdurulur. iPhone Ayarları → Gizlilik ve Güvenlik → Takip bölümünde Diyet Cebimde için takip iznini de kapatmanız istenir; uygulamaya döndüğünüzde sistem izni yeniden kontrol edilir. Uygulama içi tercih cihaz izinlerini tek başına değiştiremez. Android reklam tanımlayıcısını ve işletim sistemi reklam tercihlerini cihaz ayarlarından yönetebilirsiniz. Yerel tercihleri temizlemek iPhone takip iznini geri çekmez veya sağlayıcının daha önce işlediği verileri silmez.</p>
+        <p>Sağlık ve beslenme içeriklerinizi reklam hedeflemesi için reklam sağlayıcısına göndermeyiz. Güncel metinler uygulamada Ayarlar → Yasal Belgeler bölümündedir. Daha önce işlenen verilerle ilgili erişim veya silme talepleriniz için <a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a> adresine yazabilirsiniz. Sağlayıcının veri işleme, saklama ve gizlilik tercihleri için <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity uygulama kullanıcıları gizlilik politikasını</a> inceleyebilirsiniz.</p>
       </section>
 
       <section class="section" id="tr-8">
@@ -495,7 +503,7 @@
           <li><strong>Anthropic Claude API (ABD):</strong> isteğe bağlı yapay zekâ özellikleri (MelAI sohbeti, yemek fotoğrafı analizi, yapay zekâ ile yemek tahmini); yalnızca yapay zekâ rızasıyla ve 6. bölümde sayılan verilerle.</li>
           <li><strong>Google OAuth:</strong> kullanıcı tercihine bağlı Google ile giriş.</li>
           <li><strong>Apple ile Giriş:</strong> iOS’ta kullanıcı tercihine bağlı Apple ile giriş.</li>
-          <li><strong>Unity LevelPlay / ironSource Ads:</strong> uygulama içi reklam, ölçümleme ve ödül doğrulama (yalnızca Android sürümü).</li>
+          <li><strong>Unity LevelPlay / ironSource Ads:</strong> uygulama içi reklam, ölçümleme ve ödül doğrulama (Android ve iOS 1.4.0 ve sonraki reklamlı sürümlerde; 7. bölümdeki sürüm ve tercih koşullarıyla).</li>
           <li><strong>Railway ve altyapı hizmetleri:</strong> uygulama sunucusu, backend ve veritabanı altyapısı (sunucu bölgesi: Hollanda, AB).</li>
           <li><strong>App Store / Google Play:</strong> dağıtım, platform hizmetleri ve varsa ödeme/abonelik süreçleri.</li>
           <li><strong>Expo Notifications:</strong> yerel veya planlanmış bildirim işlevleri.</li>
@@ -510,7 +518,7 @@
           <div class="mini-card"><strong>Kamera</strong><p>Yemek fotoğrafı çekerek analiz başlatmak için kullanılır.</p></div>
           <div class="mini-card"><strong>Galeri / Fotoğraf Erişimi</strong><p>Mevcut yemek fotoğraflarını seçip analiz etmek için kullanılır.</p></div>
           <div class="mini-card"><strong>Bildirimler</strong><p>Su içme, öğün, takip veya benzeri hatırlatıcılar için kullanılır.</p></div>
-          <div class="mini-card"><strong>Reklam Tercihleri</strong><p>Reklam tanımlayıcısı ve kişiselleştirme tercihlerinizi işletim sisteminizin gizlilik ayarlarından yönetebilirsiniz.</p></div>
+          <div class="mini-card"><strong>Reklam Tercihleri</strong><p>Güncellenen reklamlı sürümlerde Ayarlar → Reklam tercihleri bölümünden ayrı kişiselleştirme tercihinizi yönetebilirsiniz. iPhone'da kişiselleştirme için ayrıca ATT izni gerekir. Cihazın reklam/takip izni işletim sistemi ayarlarından yönetilir; ayrıntılar 7. bölümdedir.</p></div>
         </div>
         <p>Mikrofon, konum, HealthKit veya Google Fit erişimi kullanıldığına dair mevcut bir uygulama kanıtı bulunmamaktadır. Bu tür izinler ileride eklenirse politika güncellenir.</p>
       </section>
@@ -599,8 +607,8 @@
         </div>
         <aside class="meta-card" aria-label="Policy information">
           <div class="meta-row"><span>Application</span><strong>Diyet Cebimde</strong></div>
-          <div class="meta-row"><span>Version</span><strong>2026.11.11.a</strong></div>
-          <div class="meta-row"><span>Last Updated</span><strong>November 11, 2026</strong></div>
+          <div class="meta-row"><span>Version</span><strong>2026.11.14.a</strong></div>
+          <div class="meta-row"><span>Last Updated</span><strong>November 14, 2026</strong></div>
           <div class="meta-row"><span>Contact</span><strong><a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a></strong></div>
           <p><small>Contact details updated: October 9, 2026</small></p>
         </aside>
@@ -645,7 +653,7 @@
           <li><strong>Health and nutrition-related data:</strong> weight, height, age, gender, target weight, body measurements and estimated body fat, allergies, calorie and macro tracking, water consumption, activity and exercise data. No diseases, diagnoses or medicines are collected.</li>
           <li><strong>Content data:</strong> summaries derived from chat content, topic/profile information, message counters, manual meal logs and food photo analysis results.</li>
           <li><strong>Technical data:</strong> app version, device and connection information, transaction records, debugging logs and security-related technical logs.</li>
-          <li><strong>Advertising and consent data:</strong> advertising identifiers, ad interaction events, consent status, platform advertising preferences and related measurement events.</li>
+          <li><strong>Advertising and preference data (in versions with ads):</strong> device/advertising identifiers, IP address, device model, operating system and app version; ad impression, click, loading, performance and reward-completion events; disclosure acknowledgement, personalization preference and system permission status. Reward verification also uses the app user ID, reward amount and a unique transaction ID. Version scope and choices are explained in section 7.</li>
           <li><strong>Internal analytics data:</strong> internal metrics generated to monitor app performance, usage statistics and service quality.</li>
         </ul>
       </section>
@@ -702,12 +710,20 @@
       </section>
 
       <section class="section" id="en-7">
-        <h2>7. Advertising, Consent and Tracking (Android only)</h2>
-        <p>This section applies only to the Android (Google Play) version. The iOS (iPhone) version has no ads and no ad SDK; it does not collect an advertising identifier and does not track you.</p>
-        <p>In the Android version, our current advertising system uses Unity LevelPlay (ironSource) and ironSource Ads. The app may display banners, full-screen ads and optional rewarded ads. Ad delivery and measurement may process device/advertising identifiers, IP address, technical device information, consent signals and ad-interaction events.</p>
-        <p>The app user ID, reward amount and a unique transaction ID are used between the advertising provider and our server to credit rewarded ads to the correct account. We do not send your health or nutrition content to the advertising provider for ad targeting.</p>
-        <p>In-app legal acceptance status is passed to the advertising SDK. Ad personalization depends on the provider's supported consent signals and device settings. You can manage advertising identifiers and personalization preferences in your device's privacy/advertising settings. Current documents are available in Settings → Legal Documents. For consent withdrawal and data-rights requests, contact <a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a>.</p>
-        <p>For the provider's data practices and privacy choices, see the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</p>
+        <h2>7. Advertising, Consent and Tracking</h2>
+        <p><strong>Version scope:</strong> The Android (Google Play) version includes ads. iOS (iPhone) 1.3.0 (build 10) contains no ad SDK and shows no ads. The iOS advertising features described below are prepared for 1.4.0 and later versions with ads; publishing this notice does not activate ads in version 1.3.0 on your device. These features apply only after you install the relevant update with ads.</p>
+        <p>Versions with ads may show banners, full-screen ads and optional rewarded ads through Unity LevelPlay (ironSource) and ironSource Ads. Ad delivery, frequency management, performance measurement, security and reward verification may process:</p>
+        <ul>
+          <li>Device and advertising identifiers, IP address, device model, operating system and app version, and other technical information.</li>
+          <li>Ad impression, click and reward-completion events, plus ad-loading and performance information.</li>
+          <li>Your separate ad-personalization preference and the device's advertising/tracking permission status.</li>
+          <li>App user ID, reward amount and a unique transaction ID to credit rewards to the correct account.</li>
+        </ul>
+        <p><strong>Disclosure before first use on iOS:</strong> Even if you previously used the ad-free version, the new advertising data processing is explained before the advertising SDK is first initialized. While you defer the disclosure, the advertising SDK is not initialized and core app features remain available. Acknowledging that you have read the disclosure does not consent to personalized ads or Apple tracking permission. The disclosure record (version, language and date) and advertising preference are stored for your account on this device.</p>
+        <p><strong>Separate personalization preference:</strong> Ad personalization is off by default in iOS 1.4.0 and Android versions with the updated advertising-preference flow. You can grant or withdraw this separate preference in Settings → Advertising preferences → Personalized ads. Accepting the general legal documents or the processing of health data does not grant permission for ad personalization. A consent signal derived from this separate choice, rather than your general legal acceptance, is passed to the advertising SDK. If your older Android version does not show this option, you can update the app and use your device's privacy/advertising settings.</p>
+        <p><strong>iPhone tracking permission:</strong> If you choose to turn on personalization, Apple's App Tracking Transparency (ATT) permission is also requested when supported by the operating system. Personalization requires both your in-app preference and iPhone tracking permission. Declining either the preference or system permission does not block core app features. Non-personalized ads may still be shown; technical and ad-interaction data may still be processed for delivery, measurement, security and reward verification. Turning off personalization does not stop all processing of advertising data.</p>
+        <p>If you previously allowed tracking on iPhone, turning off the in-app personalization preference stops new ad loads and presentations. You are asked to also turn off Diyet Cebimde in iPhone Settings → Privacy &amp; Security → Tracking; the system permission is checked again when you return to the app. The in-app preference cannot change device permissions on its own. You can manage the Android advertising identifier and operating-system advertising preferences in device settings. Clearing local preferences does not revoke iPhone tracking permission or erase data previously processed by the provider.</p>
+        <p>We do not send your health or nutrition content to the advertising provider for ad targeting. Current documents are available in Settings → Legal Documents. For access or deletion requests concerning data already processed, contact <a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a>. For the provider's data processing, retention and privacy choices, see the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</p>
       </section>
 
       <section class="section" id="en-8">
@@ -717,7 +733,7 @@
           <li><strong>Anthropic Claude API (USA):</strong> optional AI features (MelAI chat, food photo analysis, AI food lookup); only with the AI consent and only with the data listed in section 6.</li>
           <li><strong>Google OAuth:</strong> Google sign-in if chosen by the user.</li>
           <li><strong>Sign in with Apple:</strong> Apple sign-in on iOS if chosen by the user.</li>
-          <li><strong>Unity LevelPlay / ironSource Ads:</strong> in-app advertising, measurement and reward verification (Android version only).</li>
+          <li><strong>Unity LevelPlay / ironSource Ads:</strong> in-app advertising, measurement and reward verification (Android and iOS 1.4.0 and later versions with ads, subject to the version scope and choices in section 7).</li>
           <li><strong>Railway and infrastructure services:</strong> app server, backend and database infrastructure (server region: Netherlands, EU).</li>
           <li><strong>App Store / Google Play:</strong> distribution, platform services and payment/subscription processes if applicable.</li>
           <li><strong>Expo Notifications:</strong> local or scheduled notification functionality.</li>
@@ -732,7 +748,7 @@
           <div class="mini-card"><strong>Camera</strong><p>Used to take food photos and start analysis.</p></div>
           <div class="mini-card"><strong>Gallery / Photo Access</strong><p>Used to select existing food photos for analysis.</p></div>
           <div class="mini-card"><strong>Notifications</strong><p>Used for water, meal, tracking or similar reminders.</p></div>
-          <div class="mini-card"><strong>Advertising Preferences</strong><p>You can manage advertising identifiers and personalization preferences in your operating system’s privacy settings.</p></div>
+          <div class="mini-card"><strong>Advertising Preferences</strong><p>In updated versions with ads, you can manage the separate personalization preference in Settings → Advertising preferences. Personalization on iPhone also requires ATT permission. Device advertising/tracking permission is managed in operating-system settings; see section 7 for details.</p></div>
         </div>
         <p>There is currently no evidence of microphone, location, HealthKit or Google Fit access. If such permissions are added in the future, this policy will be updated.</p>
       </section>
@@ -814,7 +830,7 @@
   </main>
 
   <footer class="footer">
-    <p><strong>Diyet Cebimde</strong> · <span data-footer-tr>Son güncelleme: 11 Kasım 2026 · Sürüm 2026.11.11.a</span><span data-footer-en hidden>Last updated: November 11, 2026 · Version 2026.11.11.a</span> · <a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a></p>
+    <p><strong>Diyet Cebimde</strong> · <span data-footer-tr>Son güncelleme: 14 Kasım 2026 · Sürüm 2026.11.14.a</span><span data-footer-en hidden>Last updated: November 14, 2026 · Version 2026.11.14.a</span> · <a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a></p>
     <p><a href="https://pocketdietapp.com/">Resmî web sitesi / Official website</a> · <a href="https://play.google.com/store/apps/details?id=com.diyetcebimde.app">Google Play</a></p>
   </footer>
 
