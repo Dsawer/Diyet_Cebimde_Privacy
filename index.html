@@ -377,8 +377,8 @@
         </div>
         <aside class="meta-card" aria-label="Politika bilgileri">
           <div class="meta-row"><span>Uygulama</span><strong>Diyet Cebimde</strong></div>
-          <div class="meta-row"><span>Sürüm</span><strong>2026.11.23.b</strong></div>
-          <div class="meta-row"><span>Son Güncelleme</span><strong>23 Kasım 2026</strong></div>
+          <div class="meta-row"><span>Sürüm</span><strong>2026.11.28.a</strong></div>
+          <div class="meta-row"><span>Son Güncelleme</span><strong>28 Kasım 2026</strong></div>
           <div class="meta-row"><span>İletişim</span><strong><a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a></strong></div>
           <p><small>İletişim bilgileri güncellendi: 9 Ekim 2026</small></p>
         </aside>
@@ -473,7 +473,8 @@
           <li><strong>Plandaki öğünü fotoğrafla doğrulama:</strong> fotoğraf, o öğünde planlanan yemeklerin adları ve porsiyonları ve yazılan not.</li>
           <li><strong>Yapay zekâ ile yemek tahmini:</strong> yalnızca yazılan ve katalogda bulunmayan yemek adı. Katalogda bulunan yemekler için yapay zekâya istek gönderilmez. Fotoğrafta tanınan bir yemek katalogda yoksa, besin değeri için yalnızca o yemeğin adı ayrıca gönderilir.</li>
         </ul>
-        <p>Fotoğraf ve yemek adı isteklerine ad, e-posta adresi, kilo ve kilo geçmişi eklenmez. Fotoğraflar gönderilmeden önce küçültülür ve konum gibi dosya bilgileri (EXIF) silinir; fotoğraflar sunucumuzda saklanmaz, yalnızca analiz sonucu saklanır.</p>
+        <p>1.5.3 ve sonraki sürümlerde, fotoğraf hakkında bir soruya yanıt gönderdiğinizde veya eldeki bilgilerle tahmin istediğinizde, seçtiğiniz fotoğraf, varsa notunuz ve o fotoğrafa ilişkin soru ve yanıtlarınız analiz için Anthropic’e yeniden gönderilir.</p>
+        <p>Fotoğraf ve yemek adı isteklerine ad, e-posta adresi, kilo ve kilo geçmişi eklenmez. Fotoğraflar gönderilmeden önce küçültülür ve konum gibi dosya bilgileri (EXIF) silinir; ham fotoğraflar sunucumuzda saklanmaz. Analiz sonuçları ve sohbetin devamı için gereken bilgiler aşağıda açıklanan işlem kaydında tutulur.</p>
         <p>Anthropic bu içerikleri model eğitiminde kullanmaz; gönderilen içerikleri ve yanıtları kendi şartlarına göre en fazla 30 gün saklar, kötüye kullanım şüphesiyle işaretlenenleri 2 yıla kadar saklayabilir. MelAI tanı koymaz, tedavi önermez ve bir hastalığa özel beslenme önerisi vermez.</p>
         <p>Fotoğraftan üretilen kalori, makro besin, porsiyon ve içerik tahminleri yaklaşıktır. Yapay zekâ çıktıları eksik, hatalı veya kişisel durumunuza uygun olmayan bilgiler içerebilir.</p>
         <p>Uygulama tam sohbet geçmişini zorunlu olarak saklamayabilir; ancak konuşmadan türetilen özet, profil, konu bilgisi ve mesaj sayacı gibi kayıtlar tutulabilir. Bu özet ve profil notlarına sağlık durumu, tanı ve ilaç bilgisi eklenmemesi için yapay zekâya açık talimat verilir. Bu kayıtlar, hesap silinene veya yasal/operasyonel saklama ihtiyacı sona erene kadar saklanabilir.</p>
@@ -545,7 +546,7 @@
           <li><strong>Hesap ve profil verileri:</strong> hesap aktif olduğu sürece.</li>
           <li><strong>Beslenme, takip ve fotoğraf analizi kayıtları:</strong> hesap aktif olduğu sürece veya kullanıcı tarafından silinene kadar.</li>
           <li><strong>Konuşma özetleri:</strong> hesap silinene veya operasyonel ihtiyaç sona erene kadar.</li>
-          <li><strong>Yapay zekâ işlem sonuçları:</strong> bağlantı kesilince sonucu tekrar alabilmeniz ve tekrar ücretlendirilmesini önlemek için hesapla ilişkili işlem kimliği, istek özeti (hash), durum ve yanıt saklanır. Yanıt asistan metni veya beslenme analizi sonuçları içerebilir; bu işlem kaydında ham fotoğraf veya isteğin tam metni ayrıca saklanmaz. Sonuca tekrar erişim süresi 7 gündür. Süresi dolan yanıtlar erişime kapatılır ve bakım temizliğinde kaldırılır. Tekrar ücretlendirmeyi engelleyen işlem kimliği ve durum bilgisi hesapla ilişkili olarak saklanabilir.</li>
+          <li><strong>Yapay zekâ işlem sonuçları:</strong> bağlantı kesilince sonucu tekrar alabilmeniz ve tekrar ücretlendirilmesini önlemek için hesapla ilişkili işlem kimliği, istek özeti (hash), durum ve yanıt saklanır. Yanıt asistan metni, beslenme analizi sonucu ve fotoğraf sohbetini sürdürebilmek için önceki sorularla verdiğiniz yanıtları içerebilir; bu işlem kaydında ham fotoğraf veya isteğin tam metni ayrıca saklanmaz. Sonuca tekrar erişim süresi 7 gündür. Süresi dolan yanıtlar erişime kapatılır ve bakım temizliğinde kaldırılır. Tekrar ücretlendirmeyi engelleyen işlem kimliği ve durum bilgisi hesapla ilişkili olarak saklanabilir.</li>
           <li><strong>Teknik loglar:</strong> güvenlik, hata ayıklama ve hizmet sürekliliği için gerekli sınırlı süre boyunca; kanunen daha uzun saklama gerekirse ilgili süre boyunca.</li>
           <li><strong>Yedekler:</strong> varsa, rutin yedekleme döngüleri kapsamında üzerine yazılır veya kaldırılır; aktif işleme amacıyla kullanılmaz.</li>
           <li><strong>Yasal kayıtlar:</strong> ilgili mevzuatın zorunlu tuttuğu süre boyunca saklanabilir.</li>
@@ -622,8 +623,8 @@
         </div>
         <aside class="meta-card" aria-label="Policy information">
           <div class="meta-row"><span>Application</span><strong>Diyet Cebimde</strong></div>
-          <div class="meta-row"><span>Version</span><strong>2026.11.23.b</strong></div>
-          <div class="meta-row"><span>Last Updated</span><strong>November 23, 2026</strong></div>
+          <div class="meta-row"><span>Version</span><strong>2026.11.28.a</strong></div>
+          <div class="meta-row"><span>Last Updated</span><strong>November 28, 2026</strong></div>
           <div class="meta-row"><span>Contact</span><strong><a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a></strong></div>
           <p><small>Contact details updated: October 9, 2026</small></p>
         </aside>
@@ -718,7 +719,8 @@
           <li><strong>Checking a planned meal with a photo:</strong> the photo, the names and portions of the foods planned for that meal and the note written.</li>
           <li><strong>AI food lookup:</strong> only a typed food name that is not in the catalog. No AI request is made for foods found in the catalog. If a food recognised in a photo is not in the catalog, only that food’s name is sent separately for its nutrition values.</li>
         </ul>
-        <p>Photo and food-name requests do not include the user’s name, e-mail address, weight or weight history. Photos are resized before sending and file details such as location (EXIF) are removed; photos are not stored on our server, only the analysis result is.</p>
+        <p>In version 1.5.3 and later, when you reply to a question about a photo or ask for an estimate using the information already provided, the selected photo, your accompanying note if any, and questions and answers about that photo are sent to Anthropic again for analysis.</p>
+        <p>Photo and food-name requests do not include the user’s name, e-mail address, weight or weight history. Photos are resized before sending and file details such as location (EXIF) are removed; raw photos are not stored on our server. Analysis results and the details needed to continue the conversation are kept in the operation record described below.</p>
         <p>Anthropic does not use this content to train its models; under its own terms it keeps submitted content and responses for up to 30 days, and content flagged for suspected abuse for up to 2 years. MelAI does not diagnose, does not suggest treatment and gives no condition-specific nutrition advice.</p>
         <p>Calories, macronutrients, portions and ingredient estimates generated from photos are approximate. AI-generated outputs may be incomplete, inaccurate or unsuitable for your individual circumstances.</p>
         <p>The app may not necessarily store full chat transcripts; however, summaries, profile information, topics and message counters derived from conversations may be stored. The AI is explicitly instructed not to add health conditions, diagnoses or medicines to these summaries and profile notes. These records may be retained until account deletion or until the legal/operational need ends.</p>
@@ -790,7 +792,7 @@
           <li><strong>Account and profile data:</strong> retained while the account is active.</li>
           <li><strong>Nutrition, tracking and photo analysis records:</strong> retained while the account is active or until deleted by the user.</li>
           <li><strong>Conversation summaries:</strong> retained until account deletion or until the operational need ends.</li>
-          <li><strong>AI operation results:</strong> to recover results after a connection interruption and prevent duplicate charges, we store an account-linked operation ID, request fingerprint (hash), status and response. The response may contain assistant text or nutrition analysis results; this operation record does not separately retain the raw photo or full request text. Results can be retrieved for 7 days. Expired responses become inaccessible and are removed during maintenance cleanup. The operation ID and status may remain linked to the account to prevent duplicate charges.</li>
+          <li><strong>AI operation results:</strong> to recover results after a connection interruption and prevent duplicate charges, we store an account-linked operation ID, request fingerprint (hash), status and response. The response may include assistant text, nutrition estimates and prior questions and answers used to continue a photo conversation; this operation record does not separately retain the raw photo or full request text. Results can be retrieved for 7 days. Expired responses become inaccessible and are removed during maintenance cleanup. The operation ID and status may remain linked to the account to prevent duplicate charges.</li>
           <li><strong>Technical logs:</strong> retained only for a limited period necessary for security, debugging and service continuity, unless a longer period is required by law.</li>
           <li><strong>Backups:</strong> backup copies, if any, are overwritten or removed according to routine backup cycles and are not used for active processing.</li>
           <li><strong>Legal records:</strong> may be retained for the period required by applicable law.</li>
@@ -860,7 +862,7 @@
   </main>
 
   <footer class="footer">
-    <p><strong>Diyet Cebimde</strong> · <span data-footer-tr>Son güncelleme: 23 Kasım 2026 · Sürüm 2026.11.23.b</span><span data-footer-en hidden>Last updated: November 23, 2026 · Version 2026.11.23.b</span> · <a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a></p>
+    <p><strong>Diyet Cebimde</strong> · <span data-footer-tr>Son güncelleme: 23 Kasım 2026 · Sürüm 2026.11.28.a</span><span data-footer-en hidden>Last updated: November 23, 2026 · Version 2026.11.28.a</span> · <a href="mailto:info@pocketdietapp.com">info@pocketdietapp.com</a></p>
     <p><a href="https://pocketdietapp.com/">Resmî web sitesi / Official website</a> · <a href="https://play.google.com/store/apps/details?id=com.diyetcebimde.app">Google Play</a></p>
   </footer>
 
